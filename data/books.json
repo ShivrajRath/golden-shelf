@@ -1,5 +1,44 @@
 [
   {
+    "isbn_13": "9780393353662",
+    "title": "Are We Smart Enough to Know How Smart Animals Are?",
+    "author": "Frans de Waal",
+    "publication_year": 2016,
+    "page_count": 352,
+    "genres_tags": [
+      "Science",
+      "Biology",
+      "Psychology",
+      "Nonfiction",
+      "Nature",
+      "Animals"
+    ],
+    "goodreads": {
+      "rating": 4.14,
+      "ratings_count": 28400,
+      "review_summary_highlights": [
+        "Celebrated for dismantling anthropocentric biases with warmth, rigorous field research, and humor.",
+        "Praised for compelling experimental evidence demonstrating tool use, empathy, and strategic thinking in diverse species."
+      ]
+    },
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780393353662-L.jpg",
+    "one_sentence_hook": "A pioneering primatologist reveals how human arrogance has blinded us to the profound, diverse intelligence of the animal kingdom.",
+    "summary": {
+      "overview": "Renowned primatologist Frans de Waal explores the revolution in animal cognition, challenging centuries of human exceptionalism. By reviewing empirical studies on species ranging from crows and dolphins to octopuses and apes, de Waal shows that complex reasoning, social awareness, and emotional depth are widespread across the animal kingdom. The book urges readers to judge non-human minds by what matters to their evolutionary survival rather than through narrow human benchmarks.",
+      "key_takeaways": [
+        "Avoid Anthropodenial: Refusing to recognize shared evolutionary traits between humans and animals is just as unscientific as naive anthropomorphism.",
+        "Test Animals Within Their Umwelt: Animal intelligence must be measured using species-appropriate physical traits and sensory worlds rather than human-centric tasks.",
+        "Cognition Exists on an Evolutionary Continuum: Complex cognitive traits like episodic memory, tool manufacture, and theory of mind evolved as graded faculties rather than sudden, human-only miracles."
+      ]
+    },
+    "library_lookup": {
+      "goodreads_url": "https://www.goodreads.com/search?q=9780393353662",
+      "worldcat_url": "https://search.worldcat.org/search?q=9780393353662"
+    },
+    "id": "2026-11-27",
+    "slug": "are-we-smart-enough-to-know-how-smart-animals-are"
+  },
+  {
     "isbn_13": "9780393324822",
     "title": "Stiff: The Curious Lives of Human Cadavers",
     "author": "Mary Roach",
