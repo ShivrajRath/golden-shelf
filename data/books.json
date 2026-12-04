@@ -1,5 +1,43 @@
 [
   {
+    "isbn_13": "9780544272996",
+    "title": "What If?: Serious Scientific Answers to Absurd Hypothetical Questions",
+    "author": "Randall Munroe",
+    "publication_year": 2014,
+    "page_count": 304,
+    "genres_tags": [
+      "Science",
+      "Non-fiction",
+      "Humor",
+      "Physics",
+      "Popular Science"
+    ],
+    "goodreads": {
+      "rating": 4.15,
+      "ratings_count": 185000,
+      "review_summary_highlights": [
+        "Praise for turning complex scientific calculations into hilarious, accessible narrative breakdowns.",
+        "Highlighted for showcasing the practical beauty of Fermi estimation and first-principles scientific thinking."
+      ]
+    },
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780544272996-L.jpg",
+    "one_sentence_hook": "Former NASA roboticist Randall Munroe provides hilariously rigorous, physics-backed answers to the internet's most absurd hypothetical questions.",
+    "summary": {
+      "overview": "In What If?, xkcd creator Randall Munroe tackles bizarre hypothetical questions submitted by readers using serious scientific principles and mathematical modeling. From relativistic baseballs to pitching a mole of moles into space, Munroe demonstrates how real physics, biology, and chemistry operate under extreme parameters. The result is an engaging exploration of scientific inquiry that makes complex technical concepts thoroughly entertaining.",
+      "key_takeaways": [
+        "Extreme hypothetical scenarios serve as powerful mental models for testing the boundaries of physical laws and thermodynamics.",
+        "Order-of-magnitude estimates (Fermi calculations) allow researchers to break down impossibly complex real-world problems into solvable pieces.",
+        "Scientific inquiry flourishes when rigorous logic and empirical principles are applied to curiosity-driven questions, regardless of how absurd the premise might seem."
+      ]
+    },
+    "library_lookup": {
+      "goodreads_url": "https://www.goodreads.com/search?q=9780544272996",
+      "worldcat_url": "https://search.worldcat.org/search?q=9780544272996"
+    },
+    "id": "2026-12-04",
+    "slug": "what-if-serious-scientific-answers-to-absurd-hypothetical-questions"
+  },
+  {
     "isbn_13": "9780393353662",
     "title": "Are We Smart Enough to Know How Smart Animals Are?",
     "author": "Frans de Waal",
