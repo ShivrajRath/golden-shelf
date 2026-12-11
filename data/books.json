@@ -1,5 +1,43 @@
 [
   {
+    "isbn_13": "9780593241318",
+    "title": "Immune: A Journey into the Mysterious System That Keeps You Alive",
+    "author": "Philipp Dettmer",
+    "publication_year": 2021,
+    "page_count": 368,
+    "genres_tags": [
+      "Science",
+      "Biology",
+      "Nonfiction",
+      "Health",
+      "Medicine"
+    ],
+    "goodreads": {
+      "rating": 4.54,
+      "ratings_count": 38500,
+      "review_summary_highlights": [
+        "Lavishly illustrated and brilliantly paced, transforming complex cellular warfare into a gripping, comprehensible narrative.",
+        "Demystifies immunology without dumbing it down, offering an awe-inspiring look at the constant micro-battles defending human life."
+      ]
+    },
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780593241318-L.jpg",
+    "one_sentence_hook": "An exhilarating, richly illustrated voyage through the hyper-complex microscopic fortress that protects your body every second of every day.",
+    "summary": {
+      "overview": "Philipp Dettmer, founder of the educational animation studio Kurzgesagt, unravels the human immune system—a biological defense network rivaling the complexity of the human brain. The book explores how billions of specialized cells collaborate, communicate, and wage brutal warfare against pathogens, balancing vital defense with the catastrophic risks of friendly fire.",
+      "key_takeaways": [
+        "The innate immune response acts as a brutal, rapid-reaction vanguard using chemical alarms and indiscriminate destruction, buying critical time for targeted defenses.",
+        "The adaptive immune system crafts hyper-specific weapons through dendritic cell intelligence, T-cell education, and antibody production to neutralize resilient invaders.",
+        "Autoimmunity and inflammation reveal the razor's edge the body walks: unrestrained immune aggression damages healthy host tissue just as lethally as external pathogens."
+      ]
+    },
+    "library_lookup": {
+      "goodreads_url": "https://www.goodreads.com/search?q=9780593241318",
+      "worldcat_url": "https://search.worldcat.org/search?q=9780593241318"
+    },
+    "id": "2026-12-11",
+    "slug": "immune-a-journey-into-the-mysterious-system-that-keeps-you-alive"
+  },
+  {
     "isbn_13": "9780544272996",
     "title": "What If?: Serious Scientific Answers to Absurd Hypothetical Questions",
     "author": "Randall Munroe",
